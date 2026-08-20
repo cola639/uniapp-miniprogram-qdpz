@@ -1,10 +1,12 @@
+
+
 ### 如何开发该项目
 
 ```
 1 修改manifest.json - appid用HBuildX自动生成
 2 修改manifest.json - mp-weixin - appid 为自己appId,
 2 屏蔽manifest.json - plugins - tencentvideo
-3 屏蔽page.json - usingComponents - tencentvideo
+3 屏蔽pages.json - usingComponents - tencentvideo
 4 下载安装工具：「HBuildX」、「微信开发者工具」
 5 扫码登陆微信开发者工具
 6 将项目拖进 HBuildX - 运行 - 微信小程序 - 用VScode开发 - HBuildX自动热加载
